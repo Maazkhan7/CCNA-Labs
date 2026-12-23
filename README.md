@@ -2,17 +2,18 @@
 
 Hands-on CCNA labs by Maaz Khan: routing, switching, NAT, security and enterprise designs. Each lab has its own repository with the topology, configuration and screenshots.
 
-**53 labs** · Other tracks: [CCNP ENCOR and ENARSI Labs](https://github.com/Maazkhan7/CCNP-ENCOR-ENARSI-Labs), [Network Automation Labs](https://github.com/Maazkhan7/Network-Automation-Labs) · Portfolio: [maazkhan7.github.io](https://maazkhan7.github.io)
+**59 labs** · Other tracks: [CCNP ENCOR and ENARSI Labs](https://github.com/Maazkhan7/CCNP-ENCOR-ENARSI-Labs), [Network Automation Labs](https://github.com/Maazkhan7/Network-Automation-Labs) · Portfolio: [maazkhan7.github.io](https://maazkhan7.github.io)
 
-## Voice over IP (3)
+## Voice over IP (4)
 
 | Lab | Date |
 |---|---|
+| [Hotel Network Design: Voice and Data VLANs for 10 Rooms](https://github.com/Maazkhan7/Hotel-Network-Design-Voice-and-Data-VLANs-for-10-Rooms) | 9 Mar 2026 |
 | [Voice on Tel System Multi Branch Enterprise VoIP Network Cisco CME](https://github.com/Maazkhan7/Voice-on-Tel-System-Multi-Branch-Enterprise-VoIP-Network-Cisco-CME-) | 12 Jul 2026 |
 | [Multi Branch VoIP Telephony Network 3 Branch CME over OSPF](https://github.com/Maazkhan7/Multi-Branch-VoIP-Telephony-Network-3-Branch-CME-over-OSPF-) | 14 Jul 2026 |
 | [Secure Multi Branch VoIP over Site to Site IPsec VPN with OSPF DHCP](https://github.com/Maazkhan7/Secure-Multi-Branch-VoIP-over-Site-to-Site-IPsec-VPN-with-OSPF-DHCP) | 2 Aug 2026 |
 
-## VPN and tunnels (5)
+## VPN and tunnels (6)
 
 | Lab | Date |
 |---|---|
@@ -20,6 +21,7 @@ Hands-on CCNA labs by Maaz Khan: routing, switching, NAT, security and enterpris
 | [GRE Tunnels Between Three Bank Branches](https://github.com/Maazkhan7/GRE-Tunnels-Full-Mesh-Between-Three-Bank-Branches) | 27 Feb 2026 |
 | [Site-to-Site IPsec VPN with Static Routes, Verified with ISAKMP Debug](https://github.com/Maazkhan7/Site-to-Site-IPsec-VPN-with-Static-Routes-ISAKMP-Debug) | 28 Feb 2026 |
 | [IPsec VPN Design Across an ISP Router](https://github.com/Maazkhan7/IPsec-VPN-Across-an-ISP-Router-Crypto-Map-Design) | 1 Mar 2026 |
+| [Site-to-Site IPsec VPN with OSPF, DHCP and SSH](https://github.com/Maazkhan7/Site-to-Site-IPsec-VPN-with-OSPF-DHCP-and-SSH) | 9 Mar 2026 |
 | [Site to Site IPsec VPN over OSPF with Centralized DHCP Relay](https://github.com/Maazkhan7/Site-to-Site-IPsec-VPN-over-OSPF-with-Centralized-DHCP-Relay) | 29 Jul 2026 |
 
 ## BGP (2)
@@ -47,7 +49,7 @@ Hands-on CCNA labs by Maaz Khan: routing, switching, NAT, security and enterpris
 | [Cisco Lab Static Routing HSRP Enterprise Network](https://github.com/Maazkhan7/Cisco-Lab-Static-Routing-HSRP-Enterprise-Network-) | 25 Jun 2026 |
 | [Enterprise Multi Branch Network Static Routing HSRP DHCP Port Security](https://github.com/Maazkhan7/Enterprise-Multi-Branch-Network-Static-Routing-HSRP-DHCP-Port-Security) | 25 Jun 2026 |
 
-## Security and ACLs (14)
+## Security and ACLs (16)
 
 | Lab | Date |
 |---|---|
@@ -59,6 +61,8 @@ Hands-on CCNA labs by Maaz Khan: routing, switching, NAT, security and enterpris
 | [Three Branches on One Router: Router-on-a-Stick, Central DHCP and SSH](https://github.com/Maazkhan7/Three-Branch-Router-on-a-Stick-with-Central-DHCP-and-SSH) | 21 Feb 2026 |
 | [RIPv2 Three Branches, Nine VLANs, SSH, Telnet and Wi-Fi](https://github.com/Maazkhan7/RIPv2-Three-Branches-Nine-VLANs-with-SSH-Telnet-and-WiFi) | 24 Feb 2026 |
 | [OSPF Full Mesh: Four Bank Branches](https://github.com/Maazkhan7/OSPF-Full-Mesh-Four-Bank-Branches-with-SSH-and-Telnet) | 2 Mar 2026 |
+| [EtherChannel Between Four Switches with PAT and SSH](https://github.com/Maazkhan7/EtherChannel-Between-Four-Switches-with-PAT-and-SSH) | 8 Mar 2026 |
+| [Two-Department Network with Port Security, EtherChannel and PAT](https://github.com/Maazkhan7/Two-Department-Network-Port-Security-EtherChannel-PAT) | 10 Mar 2026 |
 | [First GNS3 VLAN Lab on an IOU Switch](https://github.com/Maazkhan7/GNS3-First-VLAN-and-SSH-Lab-on-IOU-Switch) | 8 May 2026 |
 | [Multi VLAN Enterprise Network with Firewall OSPF Routing](https://github.com/Maazkhan7/Multi-VLAN-Enterprise-Network-with-Firewall-OSPF-Routing) | 13 May 2026 |
 | [DHCP Snooping Rogue Server Attack Prevention](https://github.com/Maazkhan7/DHCP-Snooping-Rogue-Server-Attack-Prevention) | 7 Jun 2026 |
@@ -104,11 +108,13 @@ Hands-on CCNA labs by Maaz Khan: routing, switching, NAT, security and enterpris
 | [RIPv2: Three Branches, Five Floors Each, 15 VLANs](https://github.com/Maazkhan7/RIPv2-Three-Branches-Five-Floors-15-VLANs) | 8 Mar 2026 |
 | [RIP V2 Multi Branch Enterprise Network](https://github.com/Maazkhan7/RIP-V2-Multi-Branch-Enterprise-Network) | 17 Jun 2026 |
 
-## Switching (1)
+## Switching (3)
 
 | Lab | Date |
 |---|---|
 | [Router-on-a-Stick Across Four Switches with DHCP Relay](https://github.com/Maazkhan7/Router-on-a-Stick-Four-Switches-with-DHCP-Relay) | 6 Mar 2026 |
+| [EtherChannel Triangle: Three Port-Channels and PAT](https://github.com/Maazkhan7/EtherChannel-Triangle-Three-Port-Channels-with-PAT) | 9 Mar 2026 |
+| [Router-on-a-Stick at Its Limit: 23 VLANs on One Switch](https://github.com/Maazkhan7/Router-on-a-Stick-23-VLANs-on-One-Switch) | 9 Mar 2026 |
 
 ## Enterprise designs and other labs (2)
 
