@@ -2,7 +2,7 @@
 
 Hands-on CCNA labs by Maaz Khan: routing, switching, NAT, security and enterprise designs. Each lab has its own repository with the topology, configuration and screenshots.
 
-**79 labs** · Other tracks: [CCNP ENCOR and ENARSI Labs](https://github.com/Maazkhan7/CCNP-ENCOR-ENARSI-Labs), [Network Automation Labs](https://github.com/Maazkhan7/Network-Automation-Labs) · Portfolio: [maazkhan7.github.io](https://maazkhan7.github.io)
+**89 labs** · Other tracks: [CCNP ENCOR and ENARSI Labs](https://github.com/Maazkhan7/CCNP-ENCOR-ENARSI-Labs), [Network Automation Labs](https://github.com/Maazkhan7/Network-Automation-Labs) · Portfolio: [maazkhan7.github.io](https://maazkhan7.github.io)
 
 ## Voice over IP (4)
 
@@ -32,10 +32,12 @@ Hands-on CCNA labs by Maaz Khan: routing, switching, NAT, security and enterpris
 | [Enterprise Multi Branch Infrastructure with BGP Secure Management](https://github.com/Maazkhan7/Enterprise-Multi-Branch-Infrastructure-with-BGP-Secure-Management) | 4 May 2026 |
 | [BGP Multi AS Enterprise Network](https://github.com/Maazkhan7/BGP-Multi-AS-Enterprise-Network) | 24 Jun 2026 |
 
-## Redistribution (5)
+## Redistribution (7)
 
 | Lab | Date |
 |---|---|
+| [OSPF and EIGRP Redistribution on a Four-Router Ring](https://github.com/Maazkhan7/OSPF-EIGRP-Redistribution-on-a-Four-Router-Ring) | 14 Jan 2026 |
+| [RIPv2 and EIGRP Redistribution with 12 VLANs](https://github.com/Maazkhan7/RIPv2-EIGRP-Redistribution-with-12-VLANs) | 14 Jan 2026 |
 | [OSPF and EIGRP Redistribution with PAT and EtherChannel](https://github.com/Maazkhan7/OSPF-EIGRP-Redistribution-with-PAT-and-EtherChannel) | 14 Feb 2026 |
 | [OSPF and RIPv2 Mutual Redistribution with PAT](https://github.com/Maazkhan7/OSPF-RIP-Mutual-Redistribution-with-PAT-on-the-ISP-Router) | 16 Feb 2026 |
 | [Multi Branch Enterprise Network with EIGRP EIGRP to RIP Redistribution NAT PAT and Inter VLAN](https://github.com/Maazkhan7/Multi-Branch-Enterprise-Network-with-EIGRP-EIGRP-to-RIP-Redistribution-NAT-PAT-and-Inter-VLAN) | 12 May 2026 |
@@ -50,10 +52,13 @@ Hands-on CCNA labs by Maaz Khan: routing, switching, NAT, security and enterpris
 | [Cisco Lab Static Routing HSRP Enterprise Network](https://github.com/Maazkhan7/Cisco-Lab-Static-Routing-HSRP-Enterprise-Network-) | 25 Jun 2026 |
 | [Enterprise Multi Branch Network Static Routing HSRP DHCP Port Security](https://github.com/Maazkhan7/Enterprise-Multi-Branch-Network-Static-Routing-HSRP-DHCP-Port-Security) | 25 Jun 2026 |
 
-## Security and ACLs (20)
+## Security and ACLs (23)
 
 | Lab | Date |
 |---|---|
+| [DHCP Snooping: Blocking a Rogue DHCP Server](https://github.com/Maazkhan7/DHCP-Snooping-Blocking-a-Rogue-DHCP-Server) | 21 Jan 2026 |
+| [Port Security with a Fixed MAC Address and Shutdown](https://github.com/Maazkhan7/Port-Security-with-a-Fixed-MAC-Address-and-Shutdown) | 21 Jan 2026 |
+| [OSPF and EIGRP: Three Branches with a Web Server ACL](https://github.com/Maazkhan7/OSPF-EIGRP-Three-Branches-with-a-Web-Server-ACL) | 22 Jan 2026 |
 | [Two-Site OSPF Network with SSH, Telnet and TFTP Backup](https://github.com/Maazkhan7/Two-Site-OSPF-Network-with-SSH-Telnet-and-TFTP-Backup) | 4 Feb 2026 |
 | [RIPv2 Three-Branch Network with SSH, Telnet and Wi-Fi](https://github.com/Maazkhan7/RIPv2-Three-Branch-Network-with-SSH-Telnet-and-WiFi) | 7 Feb 2026 |
 | [OSPF on Three Multilayer Switches with SVIs, SSH and Telnet](https://github.com/Maazkhan7/OSPF-on-Multilayer-Switches-with-SVI-SSH-and-Telnet) | 10 Feb 2026 |
@@ -86,10 +91,14 @@ Hands-on CCNA labs by Maaz Khan: routing, switching, NAT, security and enterpris
 | [GNS3: PAT and RIPv2, Verified with Wireshark](https://github.com/Maazkhan7/GNS3-PAT-and-RIPv2-Verified-with-Wireshark) | 12 May 2026 |
 | [cisco vlan vtp nat lab](https://github.com/Maazkhan7/cisco-vlan-vtp-nat-lab) | 17 May 2026 |
 
-## OSPF (10)
+## OSPF (14)
 
 | Lab | Date |
 |---|---|
+| [Multi-Area OSPF and RIPv2: Three Branches with Wi-Fi](https://github.com/Maazkhan7/Multi-Area-OSPF-and-RIPv2-Three-Branches-with-WiFi) | 16 Jan 2026 |
+| [Redundant Three-Site Network: Multi-Area OSPF and EIGRP with 36 VLANs](https://github.com/Maazkhan7/Redundant-Three-Site-Network-Multi-Area-OSPF-and-EIGRP-36-VLANs) | 18 Jan 2026 |
+| [Two-Site OSPF Network with Multilayer Switches and Eight VLANs](https://github.com/Maazkhan7/Two-Site-OSPF-Network-with-Multilayer-Switches-and-Eight-VLANs) | 18 Jan 2026 |
+| [Multi-Area OSPF: Two Branches with WLC and DHCP Servers](https://github.com/Maazkhan7/Multi-Area-OSPF-Two-Branches-with-WLC-and-DHCP-Servers) | 28 Jan 2026 |
 | [Server Room Design: DHCP, DNS, HTTP and FTP with OSPF and PAT](https://github.com/Maazkhan7/Server-Room-Design-DHCP-DNS-HTTP-FTP-with-OSPF-and-PAT) | 23 Feb 2026 |
 | [OSPF Partial Mesh: Four Branches with DHCP on the Routers](https://github.com/Maazkhan7/OSPF-Partial-Mesh-Four-Branches-with-IOS-DHCP) | 25 Feb 2026 |
 | [Two-Branch Bank Network: Eight Floors, 16 VLANs, OSPF](https://github.com/Maazkhan7/Two-Branch-Bank-Network-Eight-Floors-16-VLANs-OSPF) | 3 Mar 2026 |
@@ -121,10 +130,11 @@ Hands-on CCNA labs by Maaz Khan: routing, switching, NAT, security and enterpris
 | [RIPv2 Three Branches: Troubleshooting a DHCP Gateway Typo](https://github.com/Maazkhan7/RIPv2-Three-Branches-DHCP-Gateway-Typo-Troubleshooting) | 15 Apr 2026 |
 | [RIP V2 Multi Branch Enterprise Network](https://github.com/Maazkhan7/RIP-V2-Multi-Branch-Enterprise-Network) | 17 Jun 2026 |
 
-## Switching (8)
+## Switching (9)
 
 | Lab | Date |
 |---|---|
+| [Router-on-a-Stick: 12 VLANs on Three Switches with DHCP Relay](https://github.com/Maazkhan7/Router-on-a-Stick-12-VLANs-Three-Switches-with-DHCP-Relay) | 12 Jan 2026 |
 | [Router-on-a-Stick Across Four Switches with DHCP Relay](https://github.com/Maazkhan7/Router-on-a-Stick-Four-Switches-with-DHCP-Relay) | 6 Mar 2026 |
 | [EtherChannel Triangle: Three Port-Channels and PAT](https://github.com/Maazkhan7/EtherChannel-Triangle-Three-Port-Channels-with-PAT) | 9 Mar 2026 |
 | [Router-on-a-Stick at Its Limit: 23 VLANs on One Switch](https://github.com/Maazkhan7/Router-on-a-Stick-23-VLANs-on-One-Switch) | 9 Mar 2026 |
